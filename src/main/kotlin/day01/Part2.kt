@@ -3,7 +3,7 @@ package me.stepbystep.day01
 import me.stepbystep.utils.fileLines
 
 fun main() {
-    fileLines(day = 1, part = 1)
+    fileLines(day = 1)
         .map { it.toInt() }
         .groupingBy { it }
         .eachCount()
